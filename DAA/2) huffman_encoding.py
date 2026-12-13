@@ -19,7 +19,7 @@ for ch in text:
 # Build Huffman Tree
 while len(nodes) > 1:
 
-    nodes.sort()
+    nodes.sort(key=lambda x: x[0])
 
     left = nodes.pop(0)
     right = nodes.pop(0)
@@ -102,4 +102,3 @@ print("Encoded String:", encoded)
 
 # Q10. Where is Huffman Encoding used?
 # A: It is used in lossless data compression. Examples include file compression formats and compression algorithms.
-
